@@ -13,10 +13,10 @@
   "dependencies": {},
   "devDependencies": {
     "@types/chrome": "0.3.10",
-    "@types/node": "26.6.11",
-    "chokidar": "6.0.0",
+    "@types/node": "26.6.12",
+    "chokidar": "6.0.1",
     "esbuild": "0.28.2",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2"
   }
 }
